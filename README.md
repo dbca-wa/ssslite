@@ -21,6 +21,12 @@ Manage new or updated project dependencies with uv like so:
 
     uv add newpackage==1.0
 
+## Testing
+
+Unit tests for the application run with pytest, like so:
+
+    uv run pytest -v
+
 ## Docker image
 
 To build a new Docker image from the `Dockerfile`:

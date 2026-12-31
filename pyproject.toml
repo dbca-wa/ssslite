@@ -14,7 +14,11 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["ipython>=9.19"]
+dev = ["ipython>=9.19", "pytest>=9.2", "pytest-mock>=3.17", "webtest>=3.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
 
 [tool.ruff]
 line-length = 120
