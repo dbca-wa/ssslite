@@ -1,20 +1,20 @@
 [project]
 name = "ssslite"
-version = "1.0.12"
+version = "1.0.13"
 description = "Lightweight embeddable HTML spatial data pages for DBCA"
 authors = [{ name = "Ashley Felton", email = "ashley.felton@dbca.wa.gov.au" }]
 license = "Apache-2.0"
 readme = "README.md"
 requires-python = ">=3.13,<4.0"
 dependencies = [
-  "bottle==0.13.4",
-  "gunicorn[fast]==26.2.0",
+  "bottle==0.13.5",
+  "gunicorn[fast]==27.0.1",
   "python-dotenv==1.2.4",
   "requests==2.34.2",
 ]
 
 [dependency-groups]
-dev = ["ipython>=9.18.1"]
+dev = ["ipython>=9.19"]
 
 [tool.ruff]
 line-length = 120

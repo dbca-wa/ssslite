@@ -64,7 +64,5 @@ target "app" {
 # Note that CI overrides tags in multi-build.yml via set: ci.tags=...
 target "ci" {
   inherits   = ["app"]
-  cache-from = ["type=gha"]
-  cache-to   = ["type=gha,mode=max"]
   pull       = true
 }
