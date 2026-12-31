@@ -57,7 +57,8 @@ def query_slip_ibp():
     if "features" in data and len(data["features"]) > 0:
         # Remove surrounding double-quotes from purpose field.
         for feature in data["features"]:
-            feature["properties"]["purpose"] = feature["properties"]["purpose"].replace('"', "")
+            purpose = feature["properties"].get("purpose") or ""
+            feature["properties"]["purpose"] = purpose.replace('"', "")
         return json.dumps(data)
     else:
         return "{}"
